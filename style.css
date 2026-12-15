@@ -1,0 +1,55 @@
+*{
+    margin: 0px;
+    border: 0px;
+}
+
+body{
+    background-color: hsl(212, 45%, 89%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main{
+    display: grid;
+    flex: 1;
+    width: 100%;
+    place-items: center;
+}
+
+.attribution{
+    margin-top: auto;
+}
+
+#QR_card{
+    background-color: white;
+    width: 320px;
+    padding: 20px;
+    box-sizing: border-box;
+    display: block;
+    text-align: center;
+    border-radius: 10px;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+#QR_image img{
+    border-radius: 10px;
+    width: 100%;
+}
+
+#QR_card h1{
+    font-weight: 700;
+    color : hsl(218, 44%, 22%);
+    font-size: x-large;
+    padding: 10px 20px 10px 20px;
+}
+
+#QR_card p{
+    font-weight: 400;
+    padding: 10px 20px 10px 20px;
+    font-size: 15px;
+    color: hsl(216, 15%, 48%);
+}
